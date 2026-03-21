@@ -1,6 +1,6 @@
 -- (Query 1) Receita, leads, conversão e ticket médio mês a mês
 -- Colunas: mês, leads (#), vendas (#), receita (k, R$), conversão (%), ticket médio (k, R$)
-with 
+with  
 --  mês, leads (#):
 	leads as (
 		select
